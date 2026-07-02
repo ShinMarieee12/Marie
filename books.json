@@ -1,0 +1,26 @@
+[
+    {
+        "book_id": 1000,
+        "title": "B",
+        "author": "B",
+        "year": "2000"
+    },
+    {
+        "book_id": 1001,
+        "title": "1892",
+        "author": "Mia",
+        "year": "2001"
+    },
+    {
+        "book_id": 2002,
+        "title": "Taguro and Sensui",
+        "author": "Maxinejiji",
+        "year": "2005"
+    },
+    {
+        "book_id": 2003,
+        "title": "Taste of Sky",
+        "author": "Ventercanard",
+        "year": "2012"
+    }
+]
